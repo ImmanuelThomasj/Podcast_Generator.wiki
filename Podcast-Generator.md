@@ -1,6 +1,4 @@
-# Podcast_Generator
-
-Welcome to the Podcast_Generator wiki! Here, you'll find everything you need to understand and use the Podcast_Generator GitHub Action effectively. This wiki provides a space to outline the roadmap of the project, track its current status, and offer comprehensive documentation to help you get the most out of the action.
+Welcome to the Podcast Generator wiki! Here, you'll find everything you need to understand and use the Podcast_Generator GitHub Action effectively. This wiki provides a space to outline the roadmap of the project, track its current status, and offer comprehensive documentation to help you get the most out of the action.
 
 ## Contents
 
